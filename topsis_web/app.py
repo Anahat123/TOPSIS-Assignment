@@ -94,7 +94,7 @@ def submit():
         )
 
     with smtplib.SMTP_SSL('smtp.gmail.com', 465) as server:
-        server.login("abilling_be23@thapar.edu", "uihglnesxskpjxpx")
+        server.login("youreamail", "gmail app password")
         server.send_message(msg)
 
     return "Result has been sent to your email."
